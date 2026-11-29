@@ -70,8 +70,7 @@ assets/sanjay-profile.jpg
 Then this image will appear here.
 -->
 
-<img src="./assets/sanjay-profile.jpg" width="280" alt="Sanjay Sharma R"/>
-
+<img src="./assets/sanjay-profile.jpj" width="280" alt="Sanjay Sharma R"/>
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Data%20Science-Explore-EF93C4?style=for-the-badge&logoColor=white" alt="Data Science"/>
