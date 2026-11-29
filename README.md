@@ -192,18 +192,25 @@ AI Applications
 <div align="center">
 
 ## 🚀 Featured Projects
+<div align="center">
 
-<a href="https://github.com/Sanjaysharma28">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=REPOSITORY_NAME_1&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Featured Project"/>
+## 🚀 Featured Projects
+
+<a href="https://github.com/Sanjaysharma28/revenue-customer-analytics-dashboard">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=revenue-customer-analytics-dashboard&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Revenue & Customer Analytics Dashboard"/>
 </a>
 
-<a href="https://github.com/Sanjaysharma28">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=REPOSITORY_NAME_2&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Featured Project"/>
+<a href="https://github.com/Sanjaysharma28/smart-healthcare-claim-processing-system">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=smart-healthcare-claim-processing-system&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Smart Healthcare Claim Processing System"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Sanjaysharma28/employee-leave-management-system">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=employee-leave-management-system&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Employee Leave Management System"/>
 </a>
 
 </div>
-
----
 
 <div align="center">
 
