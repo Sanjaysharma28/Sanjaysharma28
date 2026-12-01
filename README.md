@@ -70,15 +70,17 @@ assets/sanjay-profile.jpg
 
 <div align="center">
 
-### 🧠
+<td width="35%" align="center">
 
-# 📊
-# 🐍
-# 🤖
+<div align="center">
 
-**DATA • PYTHON • AI**
+<img src="./assets/black-hole-space.gif"
+     width="280"
+     alt="Black Hole Space Animation"/>
 
-<img src="https://img.shields.io/badge/DATA%20SCIENCE-8B5CF6?style=for-the-badge&logoColor=white" alt="Data Science"/>
+</div>
+
+</td>
 
 </div>
 </td>
