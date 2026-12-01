@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Sanjay%20Sharma%20R&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&color=0:EF93C4,50:F8BBD0,100:FF69B4" width="100%" alt="Sanjay Sharma R GitHub Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Sanjay%20Sharma%20R&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&color=0:8B5CF6,50:C4B5FD,100:6D28D9" width="100%" alt="Sanjay Sharma R GitHub Banner"/>
 
 # 👋 Hey there, I'm Sanjay Sharma R
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=850&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Data+Analytics;Machine+Learning+Enthusiast;Generative+AI+Learner;Building+Data-Driven+Solutions" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Data+Analytics;Machine+Learning+Enthusiast;Generative+AI+Learner;Building+Data-Driven+Solutions" alt="Typing SVG"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sanjaysharma28&label=Profile%20Views&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Sanjaysharma28&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
 
 <a href="https://github.com/Sanjaysharma28?tab=followers">
-<img src="https://img.shields.io/github/followers/Sanjaysharma28?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1f1f1f" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/followers/Sanjaysharma28?label=Followers&style=for-the-badge&color=8B5CF6&labelColor=1f1f1f" alt="GitHub Followers"/>
 </a>
 
 <a href="https://github.com/Sanjaysharma28?tab=repositories">
-<img src="https://img.shields.io/github/stars/Sanjaysharma28?affiliations=OWNER&style=for-the-badge&color=EF93C4&labelColor=1f1f1f" alt="GitHub Stars"/>
+<img src="https://img.shields.io/github/stars/Sanjaysharma28?affiliations=OWNER&style=for-the-badge&color=8B5CF6&labelColor=1f1f1f" alt="GitHub Stars"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Sanjaysharma28">
-<img src="https://img.shields.io/badge/GitHub-Sanjaysharma28-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Sanjaysharma28-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-## 💗 About Me
+## 💜 About Me
 
 </div>
 
@@ -66,14 +66,13 @@ I enjoy working with **Python, SQL, Data Analytics, Machine Learning, Power BI, 
 IMPORTANT:
 Upload your photo to:
 assets/sanjay-profile.jpg
-
-Then this image will appear here.
 -->
 
 <img src="./assets/sanjay-profile.jpg.jpeg" width="280" alt="Sanjay Sharma R"/>
+
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Data%20Science-Explore-EF93C4?style=for-the-badge&logoColor=white" alt="Data Science"/>
+<img src="https://img.shields.io/badge/Data%20Science-Explore-8B5CF6?style=for-the-badge&logoColor=white" alt="Data Science"/>
 
 </td>
 
@@ -112,7 +111,7 @@ Then this image will appear here.
 
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logoColor=white" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge&logoColor=white" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/Generative%20AI-6D28D9?style=for-the-badge&logoColor=white" alt="Generative AI"/>
 
 <br/><br/>
 
@@ -132,53 +131,33 @@ Then this image will appear here.
 <tr>
 
 <td align="center" width="20%">
-
-🐍
-
-**Python**
-
+🐍<br/>
+<strong>Python</strong><br/>
 Programming & Problem Solving
-
 </td>
 
 <td align="center" width="20%">
-
-📊
-
-**Data Analytics**
-
+📊<br/>
+<strong>Data Analytics</strong><br/>
 Insights & Visualization
-
 </td>
 
 <td align="center" width="20%">
-
-🗄️
-
-**SQL**
-
+🗄️<br/>
+<strong>SQL</strong><br/>
 Data Management
-
 </td>
 
 <td align="center" width="20%">
-
-🤖
-
-**Machine Learning**
-
+🤖<br/>
+<strong>Machine Learning</strong><br/>
 Predictive Analytics
-
 </td>
 
 <td align="center" width="20%">
-
-✨
-
-**Generative AI**
-
+✨<br/>
+<strong>Generative AI</strong><br/>
 AI Applications
-
 </td>
 
 </tr>
@@ -191,35 +170,34 @@ AI Applications
 <div align="center">
 
 ## 🚀 Featured Projects
-<div align="center">
-
-## 🚀 Featured Projects
 
 <a href="https://github.com/Sanjaysharma28/revenue-customer-analytics-dashboard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=revenue-customer-analytics-dashboard&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Revenue & Customer Analytics Dashboard"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=revenue-customer-analytics-dashboard&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=6D28D9&text_color=C4B5FD" alt="Revenue & Customer Analytics Dashboard"/>
 </a>
 
 <a href="https://github.com/Sanjaysharma28/smart-healthcare-claim-processing-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=smart-healthcare-claim-processing-system&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Smart Healthcare Claim Processing System"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=smart-healthcare-claim-processing-system&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=6D28D9&text_color=C4B5FD" alt="Smart Healthcare Claim Processing System"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Sanjaysharma28/employee-leave-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=employee-leave-management-system&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Employee Leave Management System"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sanjaysharma28&repo=employee-leave-management-system&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=6D28D9&text_color=C4B5FD" alt="Employee Leave Management System"/>
 </a>
 
 </div>
+
+---
 
 <div align="center">
 
 ## 📊 GitHub Analytics
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sanjaysharma28&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=FF69B4&dates=F8BBD0" width="90%" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sanjaysharma28&theme=transparent&hide_border=true&ring=8B5CF6&fire=6D28D9&currStreakLabel=8B5CF6&sideLabels=8B5CF6&currStreakNum=6D28D9&sideNums=6D28D9&dates=C4B5FD" width="90%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaysharma28&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaysharma28&bg_color=00000000&color=8B5CF6&line=6D28D9&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -234,7 +212,6 @@ AI Applications
 </div>
 
 <!--
-
 To activate the Contribution Snake:
 
 Create this file:
@@ -270,37 +247,36 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BUILD_DIR: dist
-
 -->
 
 ---
 
 <div align="center">
 
-## 💗 Connect With Me
+## 💜 Connect With Me
 
 <a href="[YOUR_LINKEDIN_URL]">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="[YOUR_X_URL]">
-<img src="https://img.shields.io/badge/X-Follow-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+<img src="https://img.shields.io/badge/X-Follow-8B5CF6?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
 
 <a href="[YOUR_INSTAGRAM_URL]">
-<img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://img.shields.io/badge/Instagram-Follow-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <a href="[YOUR_TIKTOK_URL]">
-<img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+<img src="https://img.shields.io/badge/TikTok-Follow-8B5CF6?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
 </a>
 
 <a href="[YOUR_YOUTUBE_URL]">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-EF93C4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+<img src="https://img.shields.io/badge/YouTube-Subscribe-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
 <a href="mailto:[YOUR_EMAIL]">
-<img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -315,9 +291,9 @@ jobs:
 
 ## 📈 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sanjaysharma28&show_icons=true&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github" height="180" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Sanjaysharma28&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=6D28D9&text_color=C4B5FD&rank_icon=github" height="180" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaysharma28&layout=compact&theme=transparent&hide_border=true&title_color=EF93C4&text_color=F8BBD0" height="180" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaysharma28&layout=compact&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C4B5FD" height="180" alt="Top Languages"/>
 
 </div>
 
@@ -331,33 +307,21 @@ jobs:
 <tr>
 
 <td align="center" width="33%">
-
-🐍
-
-### Python
-
+🐍<br/>
+<strong>Python</strong><br/>
 Building applications, automation and data solutions.
-
 </td>
 
 <td align="center" width="33%">
-
-📊
-
-### Data Science
-
+📊<br/>
+<strong>Data Science</strong><br/>
 Exploring data, machine learning and predictive solutions.
-
 </td>
 
 <td align="center" width="33%">
-
-🤖
-
-### AI
-
+🤖<br/>
+<strong>AI</strong><br/>
 Learning and building with Generative AI.
-
 </td>
 
 </tr>
@@ -385,7 +349,7 @@ Learning and building with Generative AI.
 
 <br/>
 
-> *"Every dataset has a story. I'm learning how to tell it."* 💗
+> *"Every dataset has a story. I'm learning how to tell it."* 💜
 
 </div>
 
@@ -393,7 +357,6 @@ Learning and building with Generative AI.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%92%97&fontSize=28&fontColor=ffffff&animation=twinkling&color=0:EF93C4,50:F8BBD0,100:FF69B4" width="100%" alt="Pink Waving Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%92%9C&fontSize=28&fontColor=ffffff&animation=twinkling&color=0:8B5CF6,50:C4B5FD,100:6D28D9" width="100%" alt="Violet Waving Footer"/>
 
 </div>
-```
