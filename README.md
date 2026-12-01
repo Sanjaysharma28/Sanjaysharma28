@@ -68,12 +68,19 @@ Upload your photo to:
 assets/sanjay-profile.jpg
 -->
 
-<img src="./assets/sanjay-profile.jpg.jpeg" width="280" alt="Sanjay Sharma R"/>
+<div align="center">
 
-<br/><br/>
+### 🧠
 
-<img src="https://img.shields.io/badge/Data%20Science-Explore-8B5CF6?style=for-the-badge&logoColor=white" alt="Data Science"/>
+# 📊
+# 🐍
+# 🤖
 
+**DATA • PYTHON • AI**
+
+<img src="https://img.shields.io/badge/DATA%20SCIENCE-8B5CF6?style=for-the-badge&logoColor=white" alt="Data Science"/>
+
+</div>
 </td>
 
 </tr>
