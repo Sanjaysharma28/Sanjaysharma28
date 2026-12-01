@@ -30,14 +30,13 @@
 
 <div align="center">
 
+<div align="center">
+
 ## 💜 About Me
 
 </div>
 
-<table>
-<tr>
-
-<td width="65%" valign="middle">
+<div align="left">
 
 ### Hey! I'm Sanjay Sharma R 👋
 
@@ -58,7 +57,7 @@ I enjoy working with **Python, SQL, Data Analytics, Machine Learning, Power BI, 
 
 > **"Turning data into insights, ideas into solutions."**
 
-</td>
+</div>
 
 <td width="35%" align="center">
 
@@ -67,17 +66,17 @@ IMPORTANT:
 Upload your photo to:
 assets/sanjay-profile.jpg
 -->
-
-<div align="center">
-
 <td width="35%" align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=380&text=◉&fontSize=150&fontColor=8B5CF6&animation=twinkling&desc=✦%20✧%20✦%20✧%20✦%20✧%20✦&descSize=20&descColor=C4B5FD&descAlignY=72"
+     width="100%"
+     alt="Floating Purple Space"/>
 
-<img src="./assets/black-hole-space.gif"
-     width="280"
-     alt="Black Hole Space Animation"/>
+<br/>
 
+<sub>DATA • PYTHON • AI</sub>
+
+</td>
 </div>
 
 </td>
