@@ -68,7 +68,7 @@ assets/sanjay-profile.jpg
 -->
 <td width="35%" align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=350&section=header&text=Data📊%20%7C%20Python🐍%7C%20Django✅%20%7C%20SQL🧑‍💻%20%7C%20ML🤖%20%7C%20AI✨&fontSize=24&fontColor=ffffff&fontAlignY=35&animation=twinkling&color=0:8B5CF6,50:C4B5FD,100:6D28D9"
+<img src="https://capsule-render.vercel.app/api?type=waving&height=350&section=header&text=Data📊%20%7C%20Python🐍%20%7C%20SQL🧑‍💻%20%7C%20ML🤖%20%7C%20AI✨&fontSize=24&fontColor=ffffff&fontAlignY=35&animation=twinkling&color=0:8B5CF6,50:C4B5FD,100:6D28D9"
      width="100%"
      alt="Data Python SQL ML AI Waving Animation"/>
 
